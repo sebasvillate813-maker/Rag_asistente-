@@ -1,6 +1,9 @@
 # Feynman — Asistente RAG de Física Universitaria
 
-**Estudiante:** _[Tu nombre aquí]_
+**Estudiante:** Juan Sebastian Ochoa Villate
+
+**Asignatura:** Aprendizaje automático machine learning
+
 **Fecha:** Junio de 2026
 
 ---
@@ -155,3 +158,9 @@ streamlit run app.py
 - Si cambias de documento, vuelve a correr `python src/ingest.py`.
 - Para usar otro dominio/documento, edita `ASSISTANT_NAME`, `ASSISTANT_ROLE` y
   `DOCUMENT_LABEL` en `src/config.py`.
+
+## 5.7 Anexo 
+  
+  -Visualización de la interfaz grafica 
+  <img width="1357" height="643" alt="image" src="https://github.com/user-attachments/assets/63a88759-dfbb-413d-80b1-9c5a62399649" />
+
